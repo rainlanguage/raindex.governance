@@ -21,10 +21,10 @@ integrity = "e0b9cfd9cf19f826b996724a61b078eea9f341183a4cd8f0a8c4e4a5599f7e8c"
 
 [[dependencies]]
 name = "raindex-interface"
-version = "0.1.17"
-url = "https://soldeer-revisions.s3.amazonaws.com/raindex-interface/0_1_17_19-11-2026_16:56:47_raindex.zip"
-checksum = "3cf0abcf864a4e3033a514e9ee8b2eb128997130405849fafe6b804fe9daa8bd"
-integrity = "a72da92d78541798fb8cd77549742e8c3714a0f3dea8a536c04bee3039dc45fa"
+version = "0.1.18"
+url = "https://soldeer-revisions.s3.amazonaws.com/raindex-interface/0_1_18_03-12-2026_13:04:24_raindex.zip"
+checksum = "97382be7202f4afcbc46379c84c9b5ef35dd8ec06797c83a003c85e6ba946758"
+integrity = "95e6d297be8ee693805fa177280bcfebd3071e6889fa9705e5376d83d4d4c6dc"
 
 [[dependencies]]
 name = "rainlang"
